@@ -400,7 +400,29 @@
 
    
                 <!-- SANA MEKTUBUM BÖLÜMÜ -->
-    <div id="mektup" class="page" style="display:none;">
+    <div id="mektup" class="page" style=" /* Kutuları ekranın tam ortasına dizen kapsayıcı */
+  .merkez-alan {
+    display: flex;
+    flex-direction: column; /* İki kutuyu alt alta sıralar */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 30px; /* İki kutu arasındaki boşluk */
+    padding: 20px;
+  }
+
+  /* Yazı kutusunun tasarımı */
+  .yazi-kutusu {
+    background-color: #ffffff;
+    max-width: 600px;
+    width: 100%;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    color: #333333;
+    line-height: 1.7;
+    text-align: center; /* Yazıları kutu içinde ortalar (sola yaslı istersen left yap) */
+  }">
         <h2>Sana Mesajım ✍️</h2>
         <p>Canım sevgilim,
 Zaman seninle akıp giderken takvim yapraklarının nasıl devrildiğini anlamak gerçekten çok zor. Bugün tam iki yıl oldu. İki koca yıl; yüzlerce kahkaha, bazen uykusuz kalınan uzun sohbetler, omuz omuza atlatılan zorluklar ve biriktirdiğimiz sayısız güzel anı demek. Geriye dönüp baktığımda, hayatımın en doğru kararının senin elini tutmak olduğunu bir kez daha anlıyorum.
